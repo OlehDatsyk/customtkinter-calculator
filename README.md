@@ -4,7 +4,7 @@ A simple, modern desktop calculator built with Python and [CustomTkinter](https:
 
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
-![License](https://img.shields.io/badge/license-unspecified-red)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 ## Features
 
@@ -79,4 +79,5 @@ Contributions are welcome. Please open an issue to discuss any significant chang
 
 ## License
 
-No license file is currently included in this repository. Until one is added, all rights are reserved by the project author. See `PROJECT_REVIEW.md` for a recommendation on choosing an open-source license.
+Released under the [MIT License](LICENSE). Copyright (c) 2026 Oleh Datsyk.
+
